@@ -1,10 +1,10 @@
-body{font-family:Arial,Helvetica,sans-serif;margin:2rem}
+body{font-family:Poppins,Helvetica,sans-serif;margin:2rem;background-color: #ffe6f2;}
 .container{max-width:800px;margin:auto}
 label{display:block;margin-top:0.5rem}
 input, textarea{width:100%;padding:0.5rem;margin-top:0.25rem}
 .flash{padding:0.5rem;border-radius:4px;margin-bottom:1rem}
 .flash.success{background:#e6ffed;border:1px solid #b6f2c7}
-.flash.error{background:#ffe6e6;border:1px solid #f2b6b6}
+.flash.error{background:#52ace9;border:1px solid #f2b6b6}
 .card{border:1px solid #ddd;padding:1rem;border-radius:6px;margin-bottom:1rem}
 .small{font-size:0.9rem;color:#555}
 .actions{margin-top:1rem}

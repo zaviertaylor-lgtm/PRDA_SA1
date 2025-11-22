@@ -1,20 +1,19 @@
-Test Cases - [Purpose / input / Steps / Expected Result / Actual Result ]
+Test Cases 
 
 1. Valid Registration
 Purpose: verify normal flow
-input: username= "Eugene" , "Eugene Foruie", email="ef@darkweb.net", age= 55, bio= "Dude wheres my car?"
-Steps: navigate to sit -> open /Register -> submit form
+input: username= "Zavier" , "Zavier Taylor", email="zavier@email.com", age= 45, bio= "Hi my name is Zavier"
+Steps: navigate to site then open /Register -> submit form
 Expected Result: redirecetd to home, view successfull Registration message & new user appears in list.
 Actual Result: As per Expected.
 
 2. Duplicate username / duplicate email
 Purpose: server-side uniqueness constraints
-Input: register username = jdoe (already inserted sample), or same email
+Input: register username = Eugene (already inserted sample), or same email
 Steps: submit registration
 Expected : flash error Error saving user: username or email might already exist. (or similar). 
 No duplicate row inserted.
 Actual Result: As per Expected.
-
 
 3. Invalid email format
 Purpose: validation
@@ -24,7 +23,21 @@ Expected: form validation error shown under the Email field (e.g. Invalid email 
 and no redirect.
 Actual Result: As per Expected.
 
-4. Edge: age = 0 (baby), and age empty
+4. Special characters in username 
+Purpose: validation
+Input: User&@!
+Steps: submit registration
+Expected: Stores data as inputed  
+Actual Result: As per Expected.
+
+5. Registration with Maximum Field Lengths
+Purpose: Verify application handles maximum allowed field lengths correctly without errors.
+Input: Username: "abcdefghijklmnopqrstuvwxyz1234" and email: "verylongemailaddressthatisstillvalid@example.com"
+Steps: submit registration
+Expected: All fields accept and validated the maximum length values 
+Actual Result: As per Expected.
+
+6. Edge: age = 0 (baby), and age empty
 Purpose: ensure age=0 is stored (not coerced to NULL) and empty age handled gracefully
 Input: age=0 and also submit with empty age
 Steps: register with age=0; register with age field empty
